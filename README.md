@@ -1,4 +1,5 @@
 # Distributed Matrix Multiplication Using MPI in C
+## Roll No. - 220710007057 (CSE 2023-27)
 
 ## Objective
 Implement matrix multiplication in parallel using MPI (Message Passing Interface). Rows of matrix A are distributed among processes, matrix B is broadcast to every process, and partial results are gathered by the root process.
